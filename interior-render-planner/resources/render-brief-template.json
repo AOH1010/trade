@@ -1,0 +1,94 @@
+{
+  "runType": "room_image_plus_moodboard_to_staged_room",
+  "photoEditLock": {
+    "sourceOfTruth": "room image",
+    "preserve": [
+      "camera angle",
+      "crop",
+      "orientation",
+      "perspective",
+      "wall geometry",
+      "ceiling plane",
+      "door/window/opening positions",
+      "fixed kitchenette/background",
+      "baseboards",
+      "all fixed anchors"
+    ],
+    "nonEditableAnchors": [
+      "outlets",
+      "switch plates",
+      "wall intercom/thermostat",
+      "ceiling recessed lights",
+      "vents",
+      "detectors",
+      "sprinklers",
+      "door",
+      "fixed cabinets",
+      "wall corners"
+    ],
+    "allowedEditLayers": [
+      "floor surface finish",
+      "movable furniture",
+      "decor",
+      "wall art",
+      "moodboard lighting",
+      "surface material styling"
+    ]
+  },
+  "roomAnalysis": {
+    "roomType": "",
+    "roomAnchors": [],
+    "spatialDiagnosis": [],
+    "circulationPlan": [],
+    "forbiddenZones": [],
+    "scaleRisks": []
+  },
+  "moodboardAnalysis": {
+    "style": "",
+    "palette": [],
+    "materials": [],
+    "moodboardInventory": [],
+    "mustInclude": [],
+    "includeIfPossible": [],
+    "styleOnly": [],
+    "omitIfTight": []
+  },
+  "furniturePlan": {
+    "mainSeating": "",
+    "tableZone": "",
+    "secondarySeating": "",
+    "lighting": "",
+    "wallDecor": "",
+    "plantDecor": "",
+    "surfaceMaterialTransfer": ""
+  },
+  "renderPrompt": {
+    "orderedPrompt": [
+      "PHOTO EDIT LOCK",
+      "ROOM ANCHOR LOCK",
+      "MOODBOARD COVERAGE LOCK",
+      "SPACE PLAN",
+      "STYLE AND MOOD",
+      "REALISM REQUIREMENTS",
+      "NEGATIVE CONSTRAINTS"
+    ],
+    "positivePrompt": "",
+    "negativePrompt": ""
+  },
+  "qcRubric": {
+    "layoutPreservation": 30,
+    "moodboardCoverage": 20,
+    "spacePlanning": 15,
+    "realism": 15,
+    "scale": 10,
+    "styleMood": 10,
+    "rejectIf": [
+      "fixed anchors move/disappear",
+      "camera/crop/orientation changes",
+      "two or more strong moodboard categories are missing",
+      "furniture blocks circulation",
+      "architecture is redesigned",
+      "render looks like a new imagined room instead of a source-photo edit"
+    ]
+  }
+}
